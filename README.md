@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Logine Adel 👋
 
-<!--
-**logineadel/logineadel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering student at Arab Academy for Science and Technology (3rd Year)  
+💻 Interested in Software Development & Full Stack Web Development  
+🚀 Currently learning Full Stack Web Development Bootcamp  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- C, C++, C#, JavaScript  
+- HTML, CSS  
+- OOP, Data Structures, Algorithms, Databases  
+
+---
+
+## 📂 Projects
+- File Compression & Decompression System (C++ Data Structures Project)
+
+---
+
+## 🛠 Tools
+- Visual Studio  
+- VS Code  
+
+---
+
+## 🌍 Languages
+- Arabic (Native)  
+- English (Fluent)
+
+---
+
+## 📫 Contact
+- Email: Logine3107@gmail.com  
+- GitHub: https://github.com/logineadel
